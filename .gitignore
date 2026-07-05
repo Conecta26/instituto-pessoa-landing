@@ -1,0 +1,9 @@
+.next
+node_modules
+out
+outputs
+dist
+.env
+.env.local
+.vercel
+*.log
